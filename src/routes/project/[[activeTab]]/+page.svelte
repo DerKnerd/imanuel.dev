@@ -308,6 +308,7 @@
 		@media screen and (min-width: 1024px) and (max-width: 1559px) {
 			top: 4.25rem;
 			width: 90vw;
+			overflow-x: auto;
 		}
 	}
 

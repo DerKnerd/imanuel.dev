@@ -4,6 +4,7 @@
 	"scripts": {
 		"dev": "vite dev --port 3000 --host 0.0.0.0",
 		"build": "vite build",
+		"test:e2e": "playwright test",
 		"preview": "vite preview",
 		"lint": "prettier --check . && eslint src",
 		"format": "prettier --write ."
@@ -12,9 +13,10 @@
 		"@eslint/js": "10.0.1",
 		"@fontsource/open-sans": "5.3.1",
 		"@fontsource/raleway": "5.3.1",
+		"@playwright/test": "^1.66.1",
 		"@sveltejs/adapter-static": "4.0.1",
-		"@sveltejs/vite-plugin-svelte": "7.3.3",
 		"@sveltejs/kit": "3.5.3",
+		"@sveltejs/vite-plugin-svelte": "7.3.3",
 		"eslint": "10.17.0",
 		"eslint-config-prettier": "10.2.0",
 		"eslint-plugin-svelte": "3.24.1",

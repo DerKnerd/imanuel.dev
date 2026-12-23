@@ -10,6 +10,14 @@ test:
     - bun lint
     - bun run build
 
+e2e:
+  image: oven/bun:1
+  stage: test
+  script:
+    - bun install --frozen-lockfile
+    - bunx playwright install --with-deps chromium
+    - bun run test:e2e
+
 pages:
   image: oven/bun:alpine
   stage: deploy
