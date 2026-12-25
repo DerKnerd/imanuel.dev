@@ -15,7 +15,7 @@
 		"@fontsource/raleway": "5.3.1",
 		"@playwright/test": "^1.66.1",
 		"@sveltejs/adapter-static": "4.0.1",
-		"@sveltejs/kit": "3.5.3",
+		"@sveltejs/kit": "3.6.0",
 		"@sveltejs/vite-plugin-svelte": "7.4.0",
 		"eslint": "10.17.0",
 		"eslint-config-prettier": "10.2.0",
