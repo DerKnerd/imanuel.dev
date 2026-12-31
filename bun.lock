@@ -6,7 +6,7 @@
       "name": "imanuel.dev",
       "devDependencies": {
         "@eslint/js": "10.0.1",
-        "@fontsource/open-sans": "6.0.0",
+        "@fontsource/open-sans": "6.0.1",
         "@fontsource/raleway": "6.0.0",
         "@playwright/test": "^1.66.1",
         "@sveltejs/adapter-static": "4.0.2",
@@ -50,7 +50,7 @@
 
     "@eslint/plugin-kit": ["@eslint/plugin-kit@0.7.3", "", { "dependencies": { "@eslint/core": "^1.2.1", "levn": "^0.4.1" } }, "sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q=="],
 
-    "@fontsource/open-sans": ["@fontsource/open-sans@6.0.0", "", {}, "sha512-tI0dZ7bR+4yudOZlqBDViEOsSEaFtS/7ABFz5Vue9sJshM1UtsWidYqu4pAaCzbRLwIbtpxsXh7QPCLJsyko2Q=="],
+    "@fontsource/open-sans": ["@fontsource/open-sans@6.0.1", "", {}, "sha512-9xe4C1G3kmA0oM8mpDg94BTTXKOLTtFDdS3rLt3w0mDTtQ4c9bnt1aqY1mqSaIf7SZFZdAeH/g6a7nNnMRRbSg=="],
 
     "@fontsource/raleway": ["@fontsource/raleway@6.0.0", "", {}, "sha512-FfSBeKLsM6rrAx5VC4TVl3OmrQlW2skPVkcrFFxaPbEQLlGrzoVT18W3mUcxWO+85iTTvHORqTQUEVVIA2Kd1w=="],
 
