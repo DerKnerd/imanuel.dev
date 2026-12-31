@@ -7,7 +7,7 @@
       "devDependencies": {
         "@eslint/js": "10.0.1",
         "@fontsource/open-sans": "6.0.0",
-        "@fontsource/raleway": "6.0.0",
+        "@fontsource/raleway": "6.0.1",
         "@playwright/test": "^1.66.1",
         "@sveltejs/adapter-static": "4.0.2",
         "@sveltejs/kit": "3.7.0",
@@ -52,7 +52,7 @@
 
     "@fontsource/open-sans": ["@fontsource/open-sans@6.0.0", "", {}, "sha512-tI0dZ7bR+4yudOZlqBDViEOsSEaFtS/7ABFz5Vue9sJshM1UtsWidYqu4pAaCzbRLwIbtpxsXh7QPCLJsyko2Q=="],
 
-    "@fontsource/raleway": ["@fontsource/raleway@6.0.0", "", {}, "sha512-FfSBeKLsM6rrAx5VC4TVl3OmrQlW2skPVkcrFFxaPbEQLlGrzoVT18W3mUcxWO+85iTTvHORqTQUEVVIA2Kd1w=="],
+    "@fontsource/raleway": ["@fontsource/raleway@6.0.1", "", {}, "sha512-MBWY7irkQSYoeTfQUMRkbOE5f9Z20w/99kIYJPrZNJ/1k5V7o1UUCxMHGyiGQ5LusNlXudzfnYu3IrTVM51O6g=="],
 
     "@humanfs/core": ["@humanfs/core@0.19.2", "", { "dependencies": { "@humanfs/types": "^0.15.0" } }, "sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA=="],
 
