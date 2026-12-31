@@ -11,7 +11,7 @@
 	},
 	"devDependencies": {
 		"@eslint/js": "10.0.1",
-		"@fontsource/open-sans": "6.0.0",
+		"@fontsource/open-sans": "6.0.1",
 		"@fontsource/raleway": "6.0.1",
 		"@playwright/test": "^1.66.1",
 		"@sveltejs/kit": "3.7.0",
